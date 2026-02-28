@@ -1,0 +1,5 @@
+config.yaml
+*.log
+.worktrees/
+.DS_Store
+docs/

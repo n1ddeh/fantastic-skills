@@ -1,0 +1,35 @@
+# fantastic-skills configuration
+# Copy this file to config.yaml and fill in your values.
+# config.yaml is gitignored — your personal config stays local.
+
+# User identity
+user:
+  email: "you@example.com"       # Used for Linear ticket assignment
+
+# Linear integration (optional — only needed for create-linear-ticket
+# and ticket context in review-pr-chomper)
+linear:
+  team: "Engineering"            # Your Linear team name
+  default_assignee: "you@example.com"
+  default_status: "Backlog"
+  default_priority: 2            # 1=Urgent, 2=High, 3=Medium, 4=Low
+  labels:
+    # Map your repo names to Linear platform label IDs
+    platforms:
+      my-backend-repo: "paste-label-uuid-here"
+      my-frontend-repo: "paste-label-uuid-here"
+    # Map change types to Linear task type label IDs
+    task_types:
+      bug: "paste-label-uuid-here"
+      feature: "paste-label-uuid-here"
+      performance: "paste-label-uuid-here"
+    # (Optional) Additional label categories specific to your org
+    # web_platforms:
+    #   frontend: "paste-label-uuid-here"
+    #   backend: "paste-label-uuid-here"
+
+# Commit message format
+commits:
+  # Regex pattern for issue IDs in branch names and commit messages
+  # Default matches JIRA/Linear style: ENG-123, PROJ-456, etc.
+  issue_id_pattern: "[A-Z]+-[0-9]+"
