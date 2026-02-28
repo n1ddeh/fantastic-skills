@@ -33,9 +33,24 @@ A collection of Claude Code skills for PR workflows, code review, and project ma
 
 ## Meet the Crew
 
-**Chomper** — A code reviewer who happens to be a shark. Once a senior engineer who watched a null pointer take down production on New Year's Eve. Can't help himself with ocean puns. Reviews your code with severity levels (Bug, Warning, Suggestion) and runs a Skeptic Agent to filter out false positives.
-
-**Bubbles** — A friendly whale who resolves PR review comments. Evaluates each comment for merit before acting, drafts thoughtful replies, and pushes back respectfully when a suggestion would make things worse.
+<table>
+<tr>
+<td width="256">
+<img width="256" height="256" alt="chomper_profile" src="https://github.com/user-attachments/assets/294d9733-904c-4efe-80c9-c8b71326a5e0" />
+</td>
+<td>
+<strong>Chomper</strong> — A code reviewer who happens to be a shark. Once a senior engineer who watched a null pointer take down production on New Year's Eve. Can't help himself with ocean puns. Reviews your code with severity levels (Bug, Warning, Suggestion) and runs a Skeptic Agent to filter out false positives.
+</td>
+</tr>
+<tr>
+<td width="256">
+<img width="256" height="256" alt="bubbles_profile" src="https://github.com/user-attachments/assets/77cf34c7-6309-46a6-95f6-c2a6da4081d8" />
+</td>
+<td>
+<strong>Bubbles</strong> — A friendly whale who resolves PR review comments. Evaluates each comment for merit before acting, drafts thoughtful replies, and pushes back respectfully when a suggestion would make things worse.
+</td>
+</tr>
+</table>
 
 ## Configuration
 
